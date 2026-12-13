@@ -21,14 +21,16 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
 
   const res = await fileStream(id, range);
   if (!res.ok && res.status !== 206) return new Response("File unavailable", { status: res.status === 404 ? 404 : 502 });
+  // Buffer the (at most 8 MB) piece so Content-Length is exact. Passing Drive's header through
+  // breaks playback when the body was decompressed on the way, as the browser waits for bytes that never come.
+  const buf = await res.arrayBuffer();
   const headers = new Headers({
     "Content-Type": res.headers.get("content-type") ?? "application/octet-stream",
+    "Content-Length": String(buf.byteLength),
     "Accept-Ranges": "bytes",
     "Cache-Control": "private, max-age=3600",
   });
-  for (const h of ["content-length", "content-range"]) {
-    const v = res.headers.get(h);
-    if (v) headers.set(h, v);
-  }
-  return new Response(res.body, { status: res.status, headers });
+  const cr = res.headers.get("content-range");
+  if (cr) headers.set("Content-Range", cr);
+  return new Response(buf, { status: res.status, headers });
 }

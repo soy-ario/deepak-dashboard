@@ -1,0 +1,4 @@
+.env*
+.impeccable
+node_modules
+.next

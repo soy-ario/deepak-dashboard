@@ -160,5 +160,5 @@ export async function deleteFile(id: string | null | undefined) {
 }
 
 export async function fileStream(id: string, range: string | null) {
-  return drive(`/files/${id}?alt=media`, { headers: range ? { Range: range } : {} });
+  return drive(`/files/${id}?alt=media`, { headers: { "Accept-Encoding": "identity", ...(range ? { Range: range } : {}) } });
 }
