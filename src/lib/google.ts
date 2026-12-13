@@ -56,6 +56,7 @@ async function accessToken(): Promise<string> {
   if (!refresh) throw new DriveNotConnected();
   const res = await fetch(TOKEN_URL, {
     method: "POST",
+    signal: AbortSignal.timeout(15_000),
     body: new URLSearchParams({
       refresh_token: refresh,
       client_id: process.env.GOOGLE_CLIENT_ID!,
@@ -78,6 +79,7 @@ async function drive(path: string, init: RequestInit = {}, base = API) {
     ...init,
     headers: { Authorization: `Bearer ${token}`, ...(init.headers ?? {}) },
     cache: "no-store",
+    signal: init.signal ?? AbortSignal.timeout(25_000),
   });
 }
 
@@ -159,6 +161,16 @@ export async function deleteFile(id: string | null | undefined) {
   if (!res.ok && res.status !== 404) throw new Error(`Drive delete failed: ${res.status} ${await res.text()}`);
 }
 
+/** Reads (part of) a file. Drive occasionally stalls or briefly 404s, so try twice, 10 s each. */
 export async function fileStream(id: string, range: string | null) {
-  return drive(`/files/${id}?alt=media`, { headers: { "Accept-Encoding": "identity", ...(range ? { Range: range } : {}) } });
+  const headers = { "Accept-Encoding": "identity", ...(range ? { Range: range } : {}) };
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const res = await drive(`/files/${id}?alt=media`, { headers, signal: AbortSignal.timeout(10_000) });
+      if (res.ok || attempt === 2 || (res.status !== 404 && res.status < 500)) return res;
+    } catch (e) {
+      if (attempt === 2) throw e;
+    }
+    await new Promise((r) => setTimeout(r, 800));
+  }
 }

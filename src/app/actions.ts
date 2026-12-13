@@ -6,7 +6,6 @@ import { getProject, sql } from "@/lib/db";
 import { createFolder, deleteFile, DriveNotConnected, rootFolder, uploadText } from "@/lib/google";
 import { cleanupDrive, refreshYoutube } from "@/lib/jobs";
 import { detectKind, detectPlatform } from "@/lib/youtube";
-import { FILE_KINDS, type FileKind } from "@/lib/types";
 
 // No login by design (see PRODUCT.md): anyone with the link can do everything.
 
@@ -80,36 +79,7 @@ const APPROVAL = { script: "script_approved_at", voice: "voice_approved_at", fin
 export async function setApproval(id: string, what: keyof typeof APPROVAL, approved: boolean) {
   const col = APPROVAL[what];
   if (!col) return;
-  await sql`update projects set ${sql(col)} = ${approved ? new Date() : null} where id = ${id}`;
-  done(id);
-}
-
-/** Records a file the browser just uploaded to Drive, replacing (and deleting) the old one. */
-export async function attachFile(
-  id: string,
-  kind: FileKind,
-  fileId: string,
-  name: string,
-  seconds?: number,
-): Promise<ActionResult> {
-  if (!FILE_KINDS.includes(kind)) return { error: "Unknown file type." };
-  const p = await getProject(id);
-  if (!p) return { error: "Video not found." };
-  const old = p[`${kind}_file_id` as `${FileKind}_file_id`];
-  await sql`update projects set ${sql(`${kind}_file_id`)} = ${fileId}, ${sql(`${kind}_file_name`)} = ${name}
-            where id = ${id}`;
-  if (kind === "voice") {
-    // Newest voice replaces the old one: its length is what counts, and it needs a fresh listen.
-    await sql`update projects set voice_seconds = ${seconds ?? null}, voice_approved_at = null where id = ${id}`;
-  }
-  if (kind === "final") await sql`update projects set final_approved_at = null where id = ${id}`;
-  if (old && old !== fileId) {
-    try {
-      await deleteFile(old);
-    } catch (e) {
-      console.error(e);
-    }
-  }
+  await sql`update projects set ${sql.id(col)} = ${approved ? new Date() : null} where id = ${id}`;
   done(id);
 }
 

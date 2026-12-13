@@ -46,7 +46,7 @@ export async function fetchYoutubeStats(ids: string[], apiKey: string): Promise<
     const batch = ids.slice(i, i + 50);
     const res = await fetch(
       `https://www.googleapis.com/youtube/v3/videos?part=statistics&id=${batch.join(",")}&key=${apiKey}`,
-      { cache: "no-store" },
+      { cache: "no-store", signal: AbortSignal.timeout(20_000) },
     );
     if (!res.ok) throw new Error(`YouTube API ${res.status}: ${await res.text()}`);
     const json = (await res.json()) as { items?: { id: string; statistics: Record<string, string> }[] };
