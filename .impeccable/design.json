@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T08:16:05.446392+00:00",
+  "title": "Design System: Dashboard",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "canonical": "#f6f7f4 (dark #0e1513)",
+        "cssVar": "--paper",
+        "tonalRamp": [
+          "#272a23",
+          "#434a36",
+          "#616a4d",
+          "#818e67",
+          "#9ea989",
+          "#bbc3ac",
+          "#d8ddd0",
+          "#f3f3f1"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface White",
+        "canonical": "#ffffff (dark #151e1a)",
+        "cssVar": "--surface",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Green-Black Ink",
+        "canonical": "#17201c (dark #e6ece8)",
+        "cssVar": "--ink",
+        "tonalRamp": [
+          "#222a27",
+          "#354a41",
+          "#4d6b5d",
+          "#668e7d",
+          "#88aa9b",
+          "#acc3b9",
+          "#d0ddd7",
+          "#f1f4f2"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#5b6660 (dark #97a69e)",
+        "cssVar": "--muted",
+        "tonalRamp": [
+          "#252826",
+          "#3c433f",
+          "#57615b",
+          "#73817a",
+          "#939f98",
+          "#b4bcb7",
+          "#d4d9d6",
+          "#f2f3f2"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#dce0da (dark #24302b)",
+        "cssVar": "--rule",
+        "tonalRamp": [
+          "#262824",
+          "#3e453a",
+          "#596454",
+          "#778570",
+          "#96a290",
+          "#b6beb1",
+          "#d5dad3",
+          "#f2f3f2"
+        ]
+      },
+      "leader": {
+        "role": "neutral",
+        "displayName": "Leader Grey",
+        "canonical": "#b4bcb6 (dark #3a4842)",
+        "cssVar": "--leader",
+        "tonalRamp": [
+          "#252826",
+          "#3c433e",
+          "#576159",
+          "#748177",
+          "#939f96",
+          "#b4bcb6",
+          "#d4d8d5",
+          "#f2f3f2"
+        ]
+      },
+      "band": {
+        "role": "primary",
+        "displayName": "Programme Green",
+        "canonical": "#123b2f (dark #0f3328)",
+        "cssVar": "--band",
+        "tonalRamp": [
+          "#1a322b",
+          "#1e624e",
+          "#2b8d70",
+          "#39bc95",
+          "#63cfb0",
+          "#92dec7",
+          "#c0ecdf",
+          "#eef6f4"
+        ]
+      },
+      "band-ink": {
+        "role": "primary",
+        "displayName": "Band Ink",
+        "canonical": "#f6f7f4 (dark #eef3f0)",
+        "cssVar": "--band-ink",
+        "tonalRamp": [
+          "#272a23",
+          "#434a36",
+          "#616a4d",
+          "#818e67",
+          "#9ea989",
+          "#bbc3ac",
+          "#d8ddd0",
+          "#f3f3f1"
+        ]
+      },
+      "band-muted": {
+        "role": "primary",
+        "displayName": "Band Sage",
+        "canonical": "#a9c2b6 (dark #93b3a5)",
+        "cssVar": "--band-muted",
+        "tonalRamp": [
+          "#222a26",
+          "#354b40",
+          "#4c6b5c",
+          "#668f7b",
+          "#88aa9a",
+          "#abc4b8",
+          "#cfddd6",
+          "#f1f4f2"
+        ]
+      },
+      "band-rule": {
+        "role": "primary",
+        "displayName": "Band Rule",
+        "canonical": "#2a5446 (dark #22493c)",
+        "cssVar": "--band-rule",
+        "tonalRamp": [
+          "#1f2e29",
+          "#2b5547",
+          "#3d7a66",
+          "#52a388",
+          "#77bba4",
+          "#a0cfc0",
+          "#c9e4db",
+          "#f0f5f3"
+        ]
+      },
+      "band-track": {
+        "role": "primary",
+        "displayName": "Band Track",
+        "canonical": "#1e5243 (dark #19473a)",
+        "cssVar": "--band-track",
+        "tonalRamp": [
+          "#1c312b",
+          "#225d4c",
+          "#31866e",
+          "#42b392",
+          "#6ac8ad",
+          "#96d9c6",
+          "#c3e9de",
+          "#eff6f4"
+        ]
+      },
+      "band-over": {
+        "role": "tertiary",
+        "displayName": "Over Coral",
+        "canonical": "#f08a74",
+        "cssVar": "--band-over",
+        "tonalRamp": [
+          "#391a14",
+          "#731f0c",
+          "#a62c12",
+          "#dd3b18",
+          "#eb6447",
+          "#f1937e",
+          "#f7c1b5",
+          "#f8eeec"
+        ]
+      },
+      "call": {
+        "role": "secondary",
+        "displayName": "Marigold Call",
+        "canonical": "#f2b632",
+        "cssVar": "--call",
+        "tonalRamp": [
+          "#3a2e12",
+          "#785508",
+          "#ad7a0b",
+          "#e6a30f",
+          "#f3bb3f",
+          "#f6cf79",
+          "#fae4b2",
+          "#f9f5ec"
+        ]
+      },
+      "call-ink": {
+        "role": "secondary",
+        "displayName": "Call Ink",
+        "canonical": "#17201c",
+        "cssVar": "--call-ink",
+        "tonalRamp": [
+          "#222a27",
+          "#354a41",
+          "#4d6b5d",
+          "#668e7d",
+          "#88aa9b",
+          "#acc3b9",
+          "#d0ddd7",
+          "#f1f4f2"
+        ]
+      },
+      "alert": {
+        "role": "tertiary",
+        "displayName": "Brick Alert",
+        "canonical": "#b8392a (dark #e8705c)",
+        "cssVar": "--alert",
+        "tonalRamp": [
+          "#351b18",
+          "#682018",
+          "#952e22",
+          "#c73e2d",
+          "#d96659",
+          "#e4948b",
+          "#f0c2bd",
+          "#f7eeed"
+        ]
+      },
+      "ok": {
+        "role": "tertiary",
+        "displayName": "Done Green",
+        "canonical": "#1f7a55 (dark #5cc08f)",
+        "cssVar": "--ok",
+        "tonalRamp": [
+          "#193429",
+          "#1a6647",
+          "#259266",
+          "#32c388",
+          "#5cd6a4",
+          "#8de2c0",
+          "#beeedb",
+          "#eef7f3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The voice-minutes figure on the home band; once per screen at most."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Video title on the video page band."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Band wordmark and the three stat figures under the band hairline."
+      },
+      "row-title": {
+        "displayName": "Row Title",
+        "purpose": "Running-order titles and step names; single line, truncated."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Statuses, buttons, notices, script text; inputs use 16px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sub-lines, stat labels, period line, footer; 600 muted for section headings."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "rise",
+        "value": "180ms cubic-bezier(0.16, 1, 0.3, 1), from opacity 0 translateY(4px)",
+        "purpose": "Notices and opened step bodies entering; only under prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "control",
+        "value": "150ms (Tailwind default ease) on background-color, opacity, transform; active scale 0.98",
+        "purpose": "Button hover and press feedback."
+      },
+      {
+        "name": "progress",
+        "value": "200ms width",
+        "purpose": "Upload progress fill."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      }
+    ],
+    "focus": {
+      "value": "2px solid var(--call), offset 2px, radius 4px",
+      "purpose": "Global :focus-visible ring; inputs instead darken their border to ink."
+    },
+    "darkMode": {
+      "strategy": "prefers-color-scheme media query re-binds the same custom properties on :root; call, call-ink and band-over are unchanged."
+    }
+  },
+  "components": [
+    {
+      "name": "Call Button",
+      "kind": "button",
+      "refersTo": "button-call",
+      "description": "The one big yes for the action due now (Approve voice).",
+      "html": "<button class=\"ds-btn ds-btn-call\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21.801 10A10 10 0 1 1 17 3.335\"/><path d=\"m9 11 3 3L22 4\"/></svg>Approve voice</button>",
+      "css": ":host{--paper:#f6f7f4;--surface:#fff;--ink:#17201c;--muted:#5b6660;--rule:#dce0da;--leader:#b4bcb6;--band:#123b2f;--band-ink:#f6f7f4;--band-muted:#a9c2b6;--band-rule:#2a5446;--band-track:#1e5243;--band-over:#f08a74;--call:#f2b632;--call-ink:#17201c;--alert:#b8392a;--ok:#1f7a55;font-family:Onest,ui-sans-serif,system-ui,sans-serif;font-feature-settings:'tnum' 1;color:var(--ink)} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;font:600 15px/1.2 Onest,ui-sans-serif,system-ui,sans-serif;border:0;cursor:pointer;transition:background-color .15s,opacity .15s,transform .15s} .ds-btn:active{transform:scale(.98)} .ds-btn:focus-visible{outline:2px solid var(--call);outline-offset:2px} .ds-btn:disabled{opacity:.5;pointer-events:none} .ds-btn-call{background:var(--call);color:var(--call-ink);min-height:48px;padding:0 20px} .ds-btn-call:hover{filter:brightness(.95)}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ordinary committing actions in Programme Green.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Save script</button>",
+      "css": ":host{--paper:#f6f7f4;--surface:#fff;--ink:#17201c;--muted:#5b6660;--rule:#dce0da;--leader:#b4bcb6;--band:#123b2f;--band-ink:#f6f7f4;--band-muted:#a9c2b6;--band-rule:#2a5446;--band-track:#1e5243;--band-over:#f08a74;--call:#f2b632;--call-ink:#17201c;--alert:#b8392a;--ok:#1f7a55;font-family:Onest,ui-sans-serif,system-ui,sans-serif;font-feature-settings:'tnum' 1;color:var(--ink)} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;font:600 15px/1.2 Onest,ui-sans-serif,system-ui,sans-serif;border:0;cursor:pointer;transition:background-color .15s,opacity .15s,transform .15s} .ds-btn:active{transform:scale(.98)} .ds-btn:focus-visible{outline:2px solid var(--call);outline-offset:2px} .ds-btn:disabled{opacity:.5;pointer-events:none} .ds-btn-primary{background:var(--band);color:var(--band-ink);min-height:44px;padding:0 16px} .ds-btn-primary:hover{opacity:.9}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary actions on surface with a hairline.",
+      "html": "<button class=\"ds-btn ds-btn-quiet\">Replace file</button>",
+      "css": ":host{--paper:#f6f7f4;--surface:#fff;--ink:#17201c;--muted:#5b6660;--rule:#dce0da;--leader:#b4bcb6;--band:#123b2f;--band-ink:#f6f7f4;--band-muted:#a9c2b6;--band-rule:#2a5446;--band-track:#1e5243;--band-over:#f08a74;--call:#f2b632;--call-ink:#17201c;--alert:#b8392a;--ok:#1f7a55;font-family:Onest,ui-sans-serif,system-ui,sans-serif;font-feature-settings:'tnum' 1;color:var(--ink)} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;font:600 15px/1.2 Onest,ui-sans-serif,system-ui,sans-serif;border:0;cursor:pointer;transition:background-color .15s,opacity .15s,transform .15s} .ds-btn:active{transform:scale(.98)} .ds-btn:focus-visible{outline:2px solid var(--call);outline-offset:2px} .ds-btn:disabled{opacity:.5;pointer-events:none} .ds-btn-quiet{background:var(--surface);color:var(--ink);border:1px solid var(--rule);min-height:44px;padding:0 16px} .ds-btn-quiet:hover{background:var(--paper)}"
+    },
+    {
+      "name": "Text Button",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Undo and other low-stakes inline actions.",
+      "html": "<button class=\"ds-btn ds-btn-text\">Undo</button>",
+      "css": ":host{--paper:#f6f7f4;--surface:#fff;--ink:#17201c;--muted:#5b6660;--rule:#dce0da;--leader:#b4bcb6;--band:#123b2f;--band-ink:#f6f7f4;--band-muted:#a9c2b6;--band-rule:#2a5446;--band-track:#1e5243;--band-over:#f08a74;--call:#f2b632;--call-ink:#17201c;--alert:#b8392a;--ok:#1f7a55;font-family:Onest,ui-sans-serif,system-ui,sans-serif;font-feature-settings:'tnum' 1;color:var(--ink)} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;font:600 15px/1.2 Onest,ui-sans-serif,system-ui,sans-serif;border:0;cursor:pointer;transition:background-color .15s,opacity .15s,transform .15s} .ds-btn:active{transform:scale(.98)} .ds-btn:focus-visible{outline:2px solid var(--call);outline-offset:2px} .ds-btn:disabled{opacity:.5;pointer-events:none} .ds-btn-text{background:none;color:var(--muted);min-height:44px;padding:0 4px;font-size:14px;font-weight:500;text-underline-offset:4px} .ds-btn-text:hover{color:var(--ink);text-decoration:underline}"
+    },
+    {
+      "name": "Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Single-line field; focus darkens the border, no ring.",
+      "html": "<input class=\"ds-input\" placeholder=\"Paste a reference link\">",
+      "css": ":host{--paper:#f6f7f4;--surface:#fff;--ink:#17201c;--muted:#5b6660;--rule:#dce0da;--leader:#b4bcb6;--band:#123b2f;--band-ink:#f6f7f4;--band-muted:#a9c2b6;--band-rule:#2a5446;--band-track:#1e5243;--band-over:#f08a74;--call:#f2b632;--call-ink:#17201c;--alert:#b8392a;--ok:#1f7a55;font-family:Onest,ui-sans-serif,system-ui,sans-serif;font-feature-settings:'tnum' 1;color:var(--ink)} .ds-input{box-sizing:border-box;width:100%;min-height:48px;padding:0 14px;border-radius:8px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);font:400 16px/1.5 Onest,ui-sans-serif,system-ui,sans-serif} .ds-input::placeholder{color:var(--muted)} .ds-input:focus{outline:none;border-color:var(--ink)}"
+    },
+    {
+      "name": "Band",
+      "kind": "nav",
+      "refersTo": "band",
+      "description": "The bottle-green programme cover atop every screen.",
+      "html": "<header class=\"ds-band\"><div class=\"ds-band-top\"><span class=\"ds-band-title\">Dashboard</span><a href=\"#\" class=\"ds-pill\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg>New video</a></div><p class=\"ds-band-label\">Voice minutes · Dec 13 – Jan 12</p><p class=\"ds-band-fig\"><span>37.5</span> <small>of 100 min</small></p></header>",
+      "css": ":host{--paper:#f6f7f4;--surface:#fff;--ink:#17201c;--muted:#5b6660;--rule:#dce0da;--leader:#b4bcb6;--band:#123b2f;--band-ink:#f6f7f4;--band-muted:#a9c2b6;--band-rule:#2a5446;--band-track:#1e5243;--band-over:#f08a74;--call:#f2b632;--call-ink:#17201c;--alert:#b8392a;--ok:#1f7a55;font-family:Onest,ui-sans-serif,system-ui,sans-serif;font-feature-settings:'tnum' 1;color:var(--ink)} .ds-band{background:var(--band);color:var(--band-ink);padding:20px 20px 24px} .ds-band-top{display:flex;justify-content:space-between;align-items:center;min-height:44px} .ds-band-title{font-size:20px;font-weight:600;letter-spacing:-.01em} .ds-pill{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:9999px;background:var(--call);color:var(--call-ink);font-weight:600;font-size:15px;text-decoration:none} .ds-pill:hover{filter:brightness(.95)} .ds-pill:focus-visible{outline:2px solid var(--call);outline-offset:2px} .ds-band-label{margin:24px 0 0;font-size:13px;color:var(--band-muted)} .ds-band-fig{margin:4px 0 0} .ds-band-fig span{font-size:44px;line-height:1;font-weight:600;letter-spacing:-.03em} .ds-band-fig small{font-size:16px;color:var(--band-muted)}"
+    },
+    {
+      "name": "Running-order Row",
+      "kind": "custom",
+      "refersTo": "run-row",
+      "description": "Signature: title, dot leader, right-edge next step, hairline rule.",
+      "html": "<ul class=\"ds-runlist\"><li><a href=\"#\" class=\"ds-run\"><span class=\"ds-run-line\"><span class=\"ds-run-title\">Monsoon launch teaser</span><span class=\"ds-leader\"></span><span class=\"ds-chip\">Approve voice</span></span><span class=\"ds-run-sub\">3 of 7 · voice 1:42</span></a></li><li><a href=\"#\" class=\"ds-run\"><span class=\"ds-run-line\"><span class=\"ds-run-title\">Founder intro</span><span class=\"ds-leader\"></span><span class=\"ds-run-right\">Upload edit</span></span><span class=\"ds-run-sub\">5 of 7</span></a></li></ul>",
+      "css": ":host{--paper:#f6f7f4;--surface:#fff;--ink:#17201c;--muted:#5b6660;--rule:#dce0da;--leader:#b4bcb6;--band:#123b2f;--band-ink:#f6f7f4;--band-muted:#a9c2b6;--band-rule:#2a5446;--band-track:#1e5243;--band-over:#f08a74;--call:#f2b632;--call-ink:#17201c;--alert:#b8392a;--ok:#1f7a55;font-family:Onest,ui-sans-serif,system-ui,sans-serif;font-feature-settings:'tnum' 1;color:var(--ink)} .ds-runlist{list-style:none;margin:0;padding:0;background:var(--paper)} .ds-runlist li{border-bottom:1px solid var(--rule)} .ds-run{display:block;padding:16px 0;color:var(--ink);text-decoration:none} .ds-run:focus-visible{outline:2px solid var(--call);outline-offset:2px;border-radius:4px} .ds-run-line{display:flex;align-items:baseline;gap:8px} .ds-run-title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:17px;font-weight:600} .ds-run:hover .ds-run-title{text-decoration:underline;text-underline-offset:3px} .ds-leader{flex:1 1 1.5rem;min-width:1.5rem;align-self:flex-end;margin-bottom:.4em;border-bottom:2px dotted var(--leader)} .ds-run-right{flex-shrink:0;font-size:15px;color:var(--muted)} .ds-chip{flex-shrink:0;font-size:15px;border-radius:6px;background:var(--call);color:var(--call-ink);padding:2px 8px;font-weight:600} .ds-run-sub{display:block;margin-top:4px;font-size:13px;color:var(--muted)}"
+    },
+    {
+      "name": "Voice-minutes Bar",
+      "kind": "custom",
+      "refersTo": "band",
+      "description": "Signature: month's voice minutes drawn to scale, one segment per video, in-progress dashed.",
+      "html": "<div class=\"ds-bar-wrap\"><div class=\"ds-bar\"><span class=\"ds-seg\" style=\"width:14%\"></span><span class=\"ds-seg\" style=\"width:9%\"></span><span class=\"ds-seg\" style=\"width:12%\"></span><span class=\"ds-seg ds-seg-pending\" style=\"width:3%\"></span><span class=\"ds-seg ds-seg-track\"></span></div></div>",
+      "css": ":host{--paper:#f6f7f4;--surface:#fff;--ink:#17201c;--muted:#5b6660;--rule:#dce0da;--leader:#b4bcb6;--band:#123b2f;--band-ink:#f6f7f4;--band-muted:#a9c2b6;--band-rule:#2a5446;--band-track:#1e5243;--band-over:#f08a74;--call:#f2b632;--call-ink:#17201c;--alert:#b8392a;--ok:#1f7a55;font-family:Onest,ui-sans-serif,system-ui,sans-serif;font-feature-settings:'tnum' 1;color:var(--ink)} .ds-bar-wrap{background:var(--band);padding:20px} .ds-bar{display:flex;gap:3px;height:10px} .ds-seg{min-width:4px;border-radius:2px;background:var(--band-ink)} .ds-seg-pending{box-sizing:border-box;background:none;border:1.5px dashed var(--band-muted)} .ds-seg-track{flex:1;background:var(--band-track)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Show Programme",
+    "overview": "Every screen reads like the printed programme handed out at a performance. A bottle-green cover band sits at the top of every screen, carrying the month's voice minutes and the few figures that matter. Below it, on cool off-white paper, each video is listed as a running order: its title on the left, a dotted leader running across, and its one next step set at the right edge the way a programme sets a running time. A producer and a client open it on a phone, with no login, and should know within one glance what is waiting for them.\n\nThe system is deliberately quiet so that one colour can shout. Marigold is held back for the single thing someone must do now: approve a voice, add a new video. Everything that is done goes muted and drops to a one-line row. Quantities are drawn to scale rather than summarised in tiles: the voice-minutes bar gives each video a segment sized by its real voice length. It refuses the grey-card SaaS dashboard with a grid of hero metric tiles.",
+    "keyCharacteristics": [
+      "Bottle-green programme cover band on every screen, full bleed, carrying the headline figures.",
+      "Hairline-ruled running-order rows joined to their status by a dotted leader.",
+      "Marigold only for \"your turn\"; brick for over-limit and errors; green check for done.",
+      "One sans family (Onest) at every level, with tabular numerals everywhere.",
+      "Flat: no shadows; depth comes from the band-to-paper split and hairline rules.",
+      "Light and dark schemes follow the system preference; both keep the green band."
+    ],
+    "rules": [
+      {
+        "name": "The One Marigold Rule",
+        "body": "Marigold marks the single thing someone must do now, and nothing else. If two marigold things show on one screen, one of them is not a \"now\".",
+        "section": "colors"
+      },
+      {
+        "name": "The Green Cover Rule",
+        "body": "Every screen opens with the bottle-green band, full bleed. The `html` background is split green over paper, so overscroll at the top stays green.",
+        "section": "colors"
+      },
+      {
+        "name": "The Nothing Twice Rule",
+        "body": "A figure is labelled once. In the published list on wider screens the numbers move into columns with their headers, and the sub-line drops them.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Programme Rule",
+        "body": "Nothing on the page casts a shadow. If an element needs to stand apart, it gets a hairline border on surface white.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** open every screen with the Programme Green band (#123b2f), full bleed, with its figures in Band Ink and Band Sage.",
+      "**Do** list things as running-order rows: title, dotted leader (2px dotted #b4bcb6), right-edge status, 1px Hairline rule.",
+      "**Do** draw quantities to scale (segment widths from real durations) instead of putting them in metric tiles.",
+      "**Do** keep tabular numerals on: every figure inherits `\"tnum\" 1` from `body`.",
+      "**Do** keep tap targets at 44px minimum and the call button at 48px.",
+      "**Do** use the 2px Marigold focus outline with a 2px offset for keyboard focus everywhere.",
+      "**Do** animate only with `rise` (180ms, cubic-bezier(0.16, 1, 0.3, 1), 4px), and only when reduced motion is not requested."
+    ],
+    "donts": [
+      "**Don't** use Marigold (#f2b632) for anything that is not the single action due now: not decoration, links or headings.",
+      "**Don't** build grey-card dashboards with a grid of hero metric tiles.",
+      "**Don't** add box shadows. The system is flat.",
+      "**Don't** use cream or warm paper. The ground is cool #f6f7f4.",
+      "**Don't** add a second typeface, and don't use uppercase, letter-spaced labels or eyebrow lines above headings.",
+      "**Don't** label a figure twice: when columns carry a number, the sub-line drops it."
+    ]
+  }
+}
